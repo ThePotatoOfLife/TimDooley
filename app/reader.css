@@ -124,3 +124,12 @@
   .teaching-contrast{grid-template-columns:1fr}
   .teaching-contrast>.teaching-vs{text-align:center}
 }
+
+/* Keep long labels and teaching examples inside their own grid tracks. */
+.reader-guide-row>div,.teaching-grid>*,.teaching-contrast>article{min-width:0;overflow-wrap:anywhere}
+.reader-guide-row b{max-width:100%;overflow-wrap:anywhere}
+.markdown pre,.archive-record pre{max-width:100%;overscroll-behavior-x:contain;color:#f4f0e5}
+@media(max-width:480px){
+ .learn-cta,.reader-guide-panel{padding:16px}
+ .teaching-card,.teaching-contrast>article{padding:13px}
+}
