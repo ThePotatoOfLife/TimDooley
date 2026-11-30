@@ -12,3 +12,16 @@
 .tim-source-loop p:last-child{border-bottom:0}.tim-source-loop strong{font:400 20px/1.35 var(--site-font-serif);color:var(--site-gold)}
 .tim-question-line{max-width:820px;margin:27px 0!important;padding:18px 20px;border-left:3px solid rgba(219,190,103,.7);background:rgba(255,255,255,.025);font:400 clamp(21px,2.65vw,28px)/1.55 var(--site-font-serif);color:var(--site-copy-strong)}
 .tim-question-line strong{color:var(--site-gold);font-weight:400}
+
+/* Narrow-reader and light-realm legibility refinements. */
+.tim-page :is(.identity-row,.job-line,.spine div,.reader-value-grid)>*{min-width:0;overflow-wrap:anywhere}
+html[data-site-floor="heaven"] .tim-page :is(.lead,.riddle blockquote,.identity-row blockquote),
+html[data-site-floor="plane"] .tim-page :is(.lead,.riddle blockquote,.identity-row blockquote){color:var(--site-copy-strong)}
+html[data-site-floor="heaven"] .tim-page .riddle p,
+html[data-site-floor="plane"] .tim-page .riddle p{color:var(--site-copy)}
+html[data-site-floor="heaven"] .tim-page .chapter-title,
+html[data-site-floor="plane"] .tim-page .chapter-title{color:var(--site-ink)!important}
+@media(max-width:680px){
+ .tim-page .page-header h1{font-size:clamp(42px,12vw,76px);overflow-wrap:anywhere}
+ .tim-page .long-section,.tim-page .riddle{padding:clamp(14px,4vw,24px)}
+}
