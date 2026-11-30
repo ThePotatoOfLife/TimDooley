@@ -61,3 +61,16 @@
   border-color:rgba(224,197,134,.20)
 }
 
+
+/* Keep artifact grids inside narrow readers; preserve scrollable tables. */
+.works-page .works-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr))}
+.works-page :is(.work-card,.life-work-card,.fruit-case,.genre-item){min-width:0;overflow-wrap:anywhere}
+.works-page .artifact-table-wrap{max-width:100%;overscroll-behavior-x:contain}
+html[data-site-floor="heaven"] .works-page .artifact-table td:first-child,
+html[data-site-floor="plane"] .works-page .artifact-table td:first-child,
+html[data-site-floor="heaven"] .works-page .life-work-card b,
+html[data-site-floor="plane"] .works-page .life-work-card b{color:var(--site-copy-strong)}
+@media(max-width:480px){
+ .works-page :is(.genre,.work-history,.artifact-shelf,.fruit-casebook,.life-work-bridge){padding-inline:12px}
+ .works-page .fruit-case{gap:12px}
+}
