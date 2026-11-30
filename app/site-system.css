@@ -572,3 +572,17 @@ html[data-site-floor] body:not(.home-body):not(.garden-body):not(.dogs-hall-page
   -webkit-backdrop-filter:none!important;
 }
 
+
+/* 2026-11-30: preserve keyboard focus within clipped navigation and restore
+   the mobile topology layout after the desktop declarations above. */
+.page-nav > a:focus-visible{
+  outline:2px solid var(--site-nav-accent);
+  outline-offset:-3px;
+}
+.topology-context-relations li > *,
+.topology-traversal-grid > *{min-width:0;overflow-wrap:anywhere}
+@media(max-width:700px){
+  .topology-context-relations li{grid-template-columns:minmax(0,1fr);gap:4px}
+  .topology-traversal-grid{grid-template-columns:minmax(0,1fr)}
+  .topology-context{padding:clamp(12px,4vw,20px)}
+}
