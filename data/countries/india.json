@@ -34,15 +34,15 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "SP.POP.TOTL",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "gdp": {
-      "value": 3956067115771.63,
+      "value": 3908963178796.46,
       "year": 2025,
       "source": "world-bank",
       "indicator": "NY.GDP.MKTP.CD",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "gdp_per_capita": {
@@ -54,19 +54,19 @@
       "confidence": "international-official"
     },
     "gdp_per_capita_ppp": {
-      "value": 11747.9160436011,
+      "value": 11825.2492582842,
       "year": 2025,
       "source": "world-bank",
       "indicator": "NY.GDP.PCAP.PP.CD",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "real_growth": {
-      "value": 7.56666179284244,
+      "value": 7.81882437165595,
       "year": 2025,
       "source": "world-bank",
       "indicator": "NY.GDP.MKTP.KD.ZG",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "inflation": {
@@ -74,7 +74,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "FP.CPI.TOTL.ZG",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "unemployment": {
@@ -82,7 +82,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "SL.UEM.TOTL.ZS",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "labour_force_participation": {
@@ -90,7 +90,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "SL.TLF.CACT.ZS",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "life_expectancy": {
@@ -106,7 +106,7 @@
       "year": 2024,
       "source": "world-bank",
       "indicator": "SP.DYN.TFRT.IN",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "urbanization": {
@@ -114,7 +114,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "SP.URB.TOTL.IN.ZS",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "internet_penetration": {
@@ -122,7 +122,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "IT.NET.USER.ZS",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     }
   },
@@ -175,6 +175,47 @@
         "date": "2024-06-09",
         "event": "Narendra Modi begins third term as Prime Minister"
       }
+    ],
+    "observation_changes": [
+      {
+        "field": "gdp",
+        "previous": {
+          "value": 3956067115771.63,
+          "year": 2025,
+          "source": "world-bank",
+          "indicator": "NY.GDP.MKTP.CD",
+          "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+          "confidence": "international-official"
+        },
+        "replaced_at": "2026-12-20T10:14:15.564004+00:00",
+        "reason": "new source observation"
+      },
+      {
+        "field": "gdp_per_capita_ppp",
+        "previous": {
+          "value": 11747.9160436011,
+          "year": 2025,
+          "source": "world-bank",
+          "indicator": "NY.GDP.PCAP.PP.CD",
+          "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+          "confidence": "international-official"
+        },
+        "replaced_at": "2026-12-20T10:14:15.564004+00:00",
+        "reason": "new source observation"
+      },
+      {
+        "field": "real_growth",
+        "previous": {
+          "value": 7.56666179284244,
+          "year": 2025,
+          "source": "world-bank",
+          "indicator": "NY.GDP.MKTP.KD.ZG",
+          "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+          "confidence": "international-official"
+        },
+        "replaced_at": "2026-12-20T10:14:15.564004+00:00",
+        "reason": "new source observation"
+      }
     ]
   },
   "research_queue": [
@@ -197,7 +238,7 @@
     "instantiated_at": "2026-09-07T12:37:31.426393+00:00",
     "instantiation_method": "canonical country index + country blueprint",
     "observation_policy": "No value is invented merely to fill a field; absent evidence remains missing/stale.",
-    "last_refresh": "2026-12-16T15:28:02.132028+00:00",
+    "last_refresh": "2026-12-20T10:14:15.564004+00:00",
     "source_priority": "international-official",
     "historical_observations_preserved": true,
     "sources": [

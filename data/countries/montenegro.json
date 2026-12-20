@@ -21,19 +21,19 @@
   },
   "observations": {
     "population": {
-      "value": 623129,
+      "value": 623115,
       "year": 2025,
       "source": "world-bank",
       "indicator": "SP.POP.TOTL",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "gdp": {
-      "value": 9232801464.79257,
+      "value": 9343898473.94732,
       "year": 2025,
       "source": "world-bank",
       "indicator": "NY.GDP.MKTP.CD",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "gdp_per_capita": {
@@ -45,19 +45,19 @@
       "confidence": "international-official"
     },
     "gdp_per_capita_ppp": {
-      "value": 35422.6449824931,
+      "value": 35849.686161148,
       "year": 2025,
       "source": "world-bank",
       "indicator": "NY.GDP.PCAP.PP.CD",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "real_growth": {
-      "value": 2.74455354258522,
+      "value": 3.32859278081786,
       "year": 2025,
       "source": "world-bank",
       "indicator": "NY.GDP.MKTP.KD.ZG",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "inflation": {
@@ -65,7 +65,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "FP.CPI.TOTL.ZG",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "unemployment": {
@@ -73,7 +73,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "SL.UEM.TOTL.ZS",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "labour_force_participation": {
@@ -81,7 +81,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "SL.TLF.CACT.ZS",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "life_expectancy": {
@@ -97,7 +97,7 @@
       "year": 2024,
       "source": "world-bank",
       "indicator": "SP.DYN.TFRT.IN",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "urbanization": {
@@ -105,7 +105,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "SP.URB.TOTL.IN.ZS",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "poverty": {
@@ -113,15 +113,15 @@
       "year": 2023,
       "source": "world-bank",
       "indicator": "SI.POV.NAHC",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "internet_penetration": {
-      "value": 88.88258428,
-      "year": 2024,
+      "value": 94.10788648,
+      "year": 2025,
       "source": "world-bank",
       "indicator": "IT.NET.USER.ZS",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     }
   },
@@ -155,6 +155,71 @@
       },
       "replaced_at": "2026-10-09T11:23:22.980162+00:00",
       "reason": "new source observation"
+    },
+    {
+      "field": "population",
+      "previous": {
+        "value": 623129,
+        "year": 2025,
+        "source": "world-bank",
+        "indicator": "SP.POP.TOTL",
+        "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+        "confidence": "international-official"
+      },
+      "replaced_at": "2026-12-20T10:14:15.564004+00:00",
+      "reason": "new source observation"
+    },
+    {
+      "field": "gdp",
+      "previous": {
+        "value": 9232801464.79257,
+        "year": 2025,
+        "source": "world-bank",
+        "indicator": "NY.GDP.MKTP.CD",
+        "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+        "confidence": "international-official"
+      },
+      "replaced_at": "2026-12-20T10:14:15.564004+00:00",
+      "reason": "new source observation"
+    },
+    {
+      "field": "gdp_per_capita_ppp",
+      "previous": {
+        "value": 35422.6449824931,
+        "year": 2025,
+        "source": "world-bank",
+        "indicator": "NY.GDP.PCAP.PP.CD",
+        "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+        "confidence": "international-official"
+      },
+      "replaced_at": "2026-12-20T10:14:15.564004+00:00",
+      "reason": "new source observation"
+    },
+    {
+      "field": "real_growth",
+      "previous": {
+        "value": 2.74455354258522,
+        "year": 2025,
+        "source": "world-bank",
+        "indicator": "NY.GDP.MKTP.KD.ZG",
+        "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+        "confidence": "international-official"
+      },
+      "replaced_at": "2026-12-20T10:14:15.564004+00:00",
+      "reason": "new source observation"
+    },
+    {
+      "field": "internet_penetration",
+      "previous": {
+        "value": 88.88258428,
+        "year": 2024,
+        "source": "world-bank",
+        "indicator": "IT.NET.USER.ZS",
+        "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+        "confidence": "international-official"
+      },
+      "replaced_at": "2026-12-20T10:14:15.564004+00:00",
+      "reason": "new source observation"
     }
   ],
   "research_queue": [
@@ -168,7 +233,7 @@
     "instantiated_at": "2026-09-07T12:37:31.426393+00:00",
     "instantiation_method": "canonical country index + country blueprint",
     "observation_policy": "No value is invented merely to fill a field; absent evidence remains missing/stale.",
-    "last_refresh": "2026-12-16T15:28:02.132028+00:00",
+    "last_refresh": "2026-12-20T10:14:15.564004+00:00",
     "source_priority": "international-official",
     "historical_observations_preserved": true,
     "enrichment_merged": true,

@@ -25,11 +25,11 @@
   },
   "observations": {
     "population": {
-      "value": 9092436,
+      "value": 9087659,
       "year": 2025,
       "source": "world-bank",
       "indicator": "SP.POP.TOTL",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "gdp": {
@@ -37,7 +37,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "NY.GDP.MKTP.CD",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "gdp_per_capita": {
@@ -49,11 +49,11 @@
       "confidence": "international-official"
     },
     "gdp_per_capita_ppp": {
-      "value": 102513.347221899,
+      "value": 102567.234175588,
       "year": 2025,
       "source": "world-bank",
       "indicator": "NY.GDP.PCAP.PP.CD",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "real_growth": {
@@ -61,7 +61,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "NY.GDP.MKTP.KD.ZG",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "inflation": {
@@ -77,7 +77,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "SL.UEM.TOTL.ZS",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "labour_force_participation": {
@@ -85,7 +85,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "SL.TLF.CACT.ZS",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "life_expectancy": {
@@ -93,7 +93,7 @@
       "year": 2024,
       "source": "world-bank",
       "indicator": "SP.DYN.LE00.IN",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "fertility": {
@@ -101,7 +101,7 @@
       "year": 2024,
       "source": "world-bank",
       "indicator": "SP.DYN.TFRT.IN",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "urbanization": {
@@ -109,7 +109,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "SP.URB.TOTL.IN.ZS",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "poverty": {
@@ -117,7 +117,7 @@
       "year": 2021,
       "source": "world-bank",
       "indicator": "SI.POV.NAHC",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "internet_penetration": {
@@ -125,7 +125,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "IT.NET.USER.ZS",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     }
   },
@@ -147,7 +147,34 @@
       "target": "efta"
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "field": "population",
+      "previous": {
+        "value": 9092436,
+        "year": 2025,
+        "source": "world-bank",
+        "indicator": "SP.POP.TOTL",
+        "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+        "confidence": "international-official"
+      },
+      "replaced_at": "2026-12-20T10:14:15.564004+00:00",
+      "reason": "new source observation"
+    },
+    {
+      "field": "gdp_per_capita_ppp",
+      "previous": {
+        "value": 102513.347221899,
+        "year": 2025,
+        "source": "world-bank",
+        "indicator": "NY.GDP.PCAP.PP.CD",
+        "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+        "confidence": "international-official"
+      },
+      "replaced_at": "2026-12-20T10:14:15.564004+00:00",
+      "reason": "new source observation"
+    }
+  ],
   "research_queue": [
     "pharmaceutical ownership",
     "Swiss financial centre",
@@ -161,7 +188,7 @@
     "instantiated_at": "2026-09-07T12:37:31.426393+00:00",
     "instantiation_method": "canonical country index + country blueprint",
     "observation_policy": "No value is invented merely to fill a field; absent evidence remains missing/stale.",
-    "last_refresh": "2026-12-16T15:28:02.132028+00:00",
+    "last_refresh": "2026-12-20T10:14:15.564004+00:00",
     "source_priority": "international-official",
     "historical_observations_preserved": true,
     "source": "World Bank World Development Indicators",

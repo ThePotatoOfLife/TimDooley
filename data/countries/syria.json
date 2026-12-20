@@ -21,11 +21,11 @@
   },
   "observations": {
     "population": {
-      "value": 25620427,
+      "value": 25731836,
       "year": 2025,
       "source": "world-bank",
       "indicator": "SP.POP.TOTL",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "gdp": {
@@ -33,7 +33,7 @@
       "year": 2022,
       "source": "world-bank",
       "indicator": "NY.GDP.MKTP.CD",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "gdp_per_capita": {
@@ -45,19 +45,19 @@
       "confidence": "international-official"
     },
     "gdp_per_capita_ppp": {
-      "value": 4905.15252202552,
+      "value": 4905.15250942316,
       "year": 2022,
       "source": "world-bank",
       "indicator": "NY.GDP.PCAP.PP.CD",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "real_growth": {
-      "value": -0.20247264200475,
+      "value": -0.202472898404949,
       "year": 2022,
       "source": "world-bank",
       "indicator": "NY.GDP.MKTP.KD.ZG",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "unemployment": {
@@ -65,7 +65,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "SL.UEM.TOTL.ZS",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "labour_force_participation": {
@@ -73,7 +73,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "SL.TLF.CACT.ZS",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "life_expectancy": {
@@ -81,7 +81,7 @@
       "year": 2024,
       "source": "world-bank",
       "indicator": "SP.DYN.LE00.IN",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "fertility": {
@@ -89,7 +89,7 @@
       "year": 2024,
       "source": "world-bank",
       "indicator": "SP.DYN.TFRT.IN",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "urbanization": {
@@ -97,7 +97,7 @@
       "year": 2025,
       "source": "world-bank",
       "indicator": "SP.URB.TOTL.IN.ZS",
-      "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+      "retrieved_at": "2026-12-20T10:14:15.564004+00:00",
       "confidence": "international-official"
     },
     "inflation": {
@@ -139,7 +139,47 @@
       "border and regional relationship"
     ]
   ],
-  "history": [],
+  "history": [
+    {
+      "field": "population",
+      "previous": {
+        "value": 25620427,
+        "year": 2025,
+        "source": "world-bank",
+        "indicator": "SP.POP.TOTL",
+        "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+        "confidence": "international-official"
+      },
+      "replaced_at": "2026-12-20T10:14:15.564004+00:00",
+      "reason": "new source observation"
+    },
+    {
+      "field": "gdp_per_capita_ppp",
+      "previous": {
+        "value": 4905.15252202552,
+        "year": 2022,
+        "source": "world-bank",
+        "indicator": "NY.GDP.PCAP.PP.CD",
+        "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+        "confidence": "international-official"
+      },
+      "replaced_at": "2026-12-20T10:14:15.564004+00:00",
+      "reason": "new source observation"
+    },
+    {
+      "field": "real_growth",
+      "previous": {
+        "value": -0.20247264200475,
+        "year": 2022,
+        "source": "world-bank",
+        "indicator": "NY.GDP.MKTP.KD.ZG",
+        "retrieved_at": "2026-12-16T15:28:02.132028+00:00",
+        "confidence": "international-official"
+      },
+      "replaced_at": "2026-12-20T10:14:15.564004+00:00",
+      "reason": "new source observation"
+    }
+  ],
   "research_queue": [
     "reconstruction finance",
     "energy and electricity infrastructure",
@@ -152,7 +192,7 @@
     "instantiated_at": "2026-09-07T12:37:31.426393+00:00",
     "instantiation_method": "canonical country index + country blueprint",
     "observation_policy": "No value is invented merely to fill a field; absent evidence remains missing/stale.",
-    "last_refresh": "2026-12-16T15:28:02.132028+00:00",
+    "last_refresh": "2026-12-20T10:14:15.564004+00:00",
     "source_priority": "international-official",
     "historical_observations_preserved": true,
     "enrichment_merged": true,
