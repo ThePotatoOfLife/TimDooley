@@ -1,8 +1,8 @@
 {
   "id":"world-relational-map",
   "title":"World Relational Map — North / West / East / South / Faith / Tikkun / Ledger",
-  "version":"1.0.0",
-  "updated":"2026-09-10",
+  "version":"1.1.0",
+  "updated":"2027-01-01",
   "status":"working atlas schema with empirical and project-symbolic layers",
   "purpose":"Power a clickable world map where every country can be inspected as a node in overlapping geopolitical, economic, religious, institutional and Potatoverse relationships. The map deliberately supports overlaps rather than forcing each country into one bloc.",
   "epistemic_firewall":[
@@ -24,15 +24,15 @@
     {"id":"tikkun","label":"Tikkun / repair","kind":"comparative_ethics","description":"Maps repair tasks: truth, protection, restitution, release from permanent dependency, rebuilding, institutional improvement and future capacity."}
   ],
   "project_axis":{
-    "updated":"2026-09-10",
+    "updated":"2027-01-01",
     "rule":"These are relational fields, not annexation, citizenship, legal sovereignty or claims of consent.",
     "north":{
       "anchor":["DNK","GRL","FRO"],
-      "core":["CAN","ISL","NOR","SWE","FIN"],
+      "core":["CAN","NOR","SWE","FIN"],
       "european_field":["DEU","NLD","BEL","FRA","ESP","PRT","ITA","GRC","IRL"],
       "under_axis":["EST"],
       "strategic_extension":["UKR","TUR"],
-      "variable":["GBR"],
+      "partial_50_percent":["ISL","GBR"],
       "shared":["AUS"],
       "external":["USA","ISR"],
       "excluded_current_version":["RUS"],
@@ -41,7 +41,8 @@
     },
     "west":{
       "project_poles":["USA","ISR"],
-      "strongly_western_connected":["GBR","AUS","NZL","JPN","KOR","CAN"],
+      "strongly_western_connected":["GBR","AUS","NZL","JPN","KOR"],
+      "excluded_current_version":["BRA","CHL","URY","ARG","CAN"],
       "note":"This is Tim/Potatoverse interpretive vocabulary. Use NATO, AUKUS, Five Eyes, treaties, trade and other empirical edges when making factual claims about alignment."
     },
     "east":{
@@ -130,7 +131,7 @@
     "TUR":{"project_axis":["north:strategic-extension"],"role":"NATO member and late endpoint/gate in the recovered Canada-to-Turkey North arc; also deeply connected to Europe, Middle East, Black Sea and Islamic history.","repair_questions":["Treat Turkey as a bridge node with multiple simultaneous systems rather than a single civilizational label."]},
     "UKR":{"project_axis":["north:strategic-extension"],"role":"Strategic extension in Tim's North model and central node in current European security relations.","repair_questions":["Sovereignty, reconstruction, security guarantees, infrastructure and long-term European capability."]},
     "EST":{"project_axis":["north:under-axis"],"role":"Recovered as 'under the North Axis'; empirically EU/NATO/Baltic/Nordic-connected.","repair_questions":["Clarify whether under-axis is symbolic topology, functional chain membership or later political status."]},
-    "GBR":{"project_axis":["north:variable","west:strong"],"role":"Historically variable in Tim's North formulations; strong empirical NATO/Five-Eyes/AUKUS Western relations. Constituent-nation wording such as England/Scotland must not be confused with sovereign-state status.","repair_questions":["Version England/Scotland/UK statements instead of flattening them."]}
+    "GBR":{"project_axis":["north:partial (50%)","west:strong"],"role":"50% project North affiliation as of 2027-01-01; strong empirical NATO/Five-Eyes/AUKUS Western relations. Constituent-nation wording such as England/Scotland must not be confused with sovereign-state status.","repair_questions":["Version England/Scotland/UK statements instead of flattening them."]}
   },
   "curated_edges":[
     {"a":"DNK","b":"GRL","types":["constitutional","fiscal","security","infrastructure","culture"],"layer":"empirical","note":"Kingdom relation with Greenlandic self-government; exact competences should be sourced per topic."},

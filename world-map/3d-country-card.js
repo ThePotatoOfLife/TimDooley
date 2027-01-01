@@ -166,7 +166,7 @@ async function contextualRows(code, shared = null) {
   const axisLayers = layers.active().filter(id => String(id).startsWith('axis.'));
   if (axisLayers.length) {
     const axis = await axisContext(code);
-    if (axis.orientations.length) result.push(['Axis orientation', axis.orientations.map(item => `${item.axis}: ${item.role}`).join(' · ')]);
+    if (axis.orientations.length) result.push(['Axis orientation', axis.orientations.map(item => `${item.axis}: ${typeof item.strength === 'number' ? `${Math.round(item.strength * 100)}% (${item.role})` : item.role}`).join(' · ')]);
     if (axis.chains.length) result.push(['Functional chains', axis.chains.slice(0, 3).map(item => item.label).join(' · ')]);
   }
   return result;

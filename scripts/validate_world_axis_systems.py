@@ -101,6 +101,8 @@ def validate_axis_source(codes: set[str]) -> dict:
             assert item.get("confidence") in CONFIDENCE, f"{code}: invalid confidence {item.get('confidence')!r}"
             assert item.get("basis") in BASIS, f"{code}: invalid basis"
             assert str(item.get("note") or "").strip(), f"{code}: orientation note required"
+            if "strength" in item:
+                assert type(item["strength"]) in (int, float) and 0 < item["strength"] <= 1, f"{code}: invalid affiliation strength"
     for code, (role, confidence) in EXPECTED_EUROPEAN_NORTH.items():
         north = [item for item in (profiles.get(code, {}).get("orientations") or []) if item.get("axis") == "north"]
         assert north, f"{code}: missing required North orientation"
@@ -108,6 +110,12 @@ def validate_axis_source(codes: set[str]) -> dict:
         assert north[0].get("confidence") == confidence, f"{code}: expected North confidence {confidence}"
         assert north[0].get("basis") == "project-synthesis", f"{code}: expected project-synthesis basis"
         assert str(north[0].get("note") or "").strip(), f"{code}: North note required"
+    for code in ("ISL", "GBR"):
+        assert any(item.get("axis") == "north" and item.get("strength") == 0.5 for item in profiles[code]["orientations"]), f"{code}: expected half North"
+    for code in ("CAN", "BRA", "CHL", "URY", "ARG"):
+        assert not any(item.get("axis") == "west" for item in profiles[code]["orientations"]), f"{code}: must not be West"
+    assert any(item.get("axis") == "north" for item in profiles["CAN"]["orientations"])
+    assert any(item.get("axis") == "east" for item in profiles["BRA"]["orientations"])
     aus = profiles.get("AUS", {}).get("orientations") or []
     assert any(item.get("axis") == "south" and item.get("role") == "primary" for item in aus), "Australia must remain South-primary"
     assert not any(item.get("axis") == "north" for item in aus), "Australia must no longer be selected in North"
@@ -172,6 +180,12 @@ def validate_runtime(codes: set[str], entity_codes: set[str]) -> None:
     for code in {"EST", "UKR", "TUR", "XKX", *EXPECTED_EUROPEAN_NORTH.keys()}:
         assert code in north_members, f"runtime North membership missing {code}; N overlay would omit it"
     assert "AUS" not in north_members, "runtime North membership must not include Australia"
+    assert {"ISL", "GBR", "CAN"} <= north_members
+    for code in ("ISL", "GBR"):
+        assert any(item.get("axis") == "north" and item.get("strength") == 0.5 for item in runtime_profiles[code]["orientations"])
+    west_members = set((axis.get("memberships") or {}).get("west") or [])
+    assert not ({"CAN", "BRA", "CHL", "URY", "ARG"} & west_members)
+    assert "BRA" in (axis.get("memberships") or {}).get("east", [])
     kosovo = (entities.get("territories") or {}).get("XKX") or {}
     assert kosovo.get("canonical_country") is False, "Kosovo must remain outside the canonical 195-country sovereign index"
     assert kosovo.get("render_status") == "current", "Kosovo must be renderable from the existing geometry"

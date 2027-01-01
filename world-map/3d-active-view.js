@@ -125,10 +125,17 @@ async function setMembership(code, entries) {
   const memberships = [];
   for (const entry of entries) {
     let member = false;
-    if (entry.runtime_axis) member = (await runtime.axisMembers?.(entry.runtime_axis) || []).includes(code);
+    let strength = null;
+    if (entry.runtime_axis) {
+      member = (await runtime.axisMembers?.(entry.runtime_axis) || []).includes(code);
+      if (member) {
+        const profile = await runtime.axisProfile?.(code);
+        strength = profile?.orientations?.find(item => item.axis === entry.runtime_axis && typeof item.strength === 'number')?.strength ?? null;
+      }
+    }
     else if (entry.id.startsWith('group.')) member = (await runtime.members?.(entry.id.slice(6)) || []).includes(code);
     else member = Boolean(await query?.matches?.(code));
-    memberships.push({ id:entry.id, label:entry.label, member, epistemicType:entry.epistemic_type || null, notes:entry.notes || null });
+    memberships.push({ id:entry.id, label:entry.label, member, strength, epistemicType:entry.epistemic_type || null, notes:entry.notes || null });
   }
   const mode = query?.getMode?.() || 'any';
   const states = memberships.map(item => item.member);

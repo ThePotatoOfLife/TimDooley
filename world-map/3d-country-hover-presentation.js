@@ -37,7 +37,7 @@ function answerLine(row) {
   }
   if (answer.kind === 'set') {
     const memberships = answer.memberships?.memberships || row?.memberships?.memberships || [];
-    const detail = memberships.slice(0, 3).map(item => `${item.label} ${item.member ? 'yes' : 'no'}`).join(' · ');
+    const detail = memberships.slice(0, 3).map(item => `${item.label} ${item.member ? (typeof item.strength === 'number' ? `${Math.round(item.strength * 100)}%` : 'yes') : 'no'}`).join(' · ');
     return `<div class="atlas-hover-answer">${esc(answer.display || 'Outside')}${detail ? ` · ${esc(detail)}` : ''}</div>`;
   }
   return '';

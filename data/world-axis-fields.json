@@ -1,7 +1,7 @@
 {
   "id": "world-axis-fields",
-  "version": "1.2.0",
-  "updated": "2026-09-10",
+  "version": "1.3.0",
+  "updated": "2027-01-01",
   "purpose": "Versioned country-to-field registry for the World Relational Atlas. It separates Tim/Potatoverse axis assignments from empirical institutions while preserving overlap, uncertainty, timeline and provenance.",
   "boundary": "North, West, East and South are project interpretive fields, not borders, sovereignty, citizenship, ethnicity, consent or legal alignment. Center is a convergence/hinge arena rather than a fifth territorial bloc. Countries may overlap fields. Empirical memberships remain separate evidence layers.",
   "palette": {
@@ -23,8 +23,9 @@
   "project_fields": {
     "north": {
       "status": "most-developed project field",
-      "explicit_or_recovered_primary": ["DNK","GRL","FRO","CAN","ISL","NOR","SWE","FIN","DEU","NLD","BEL","FRA","ESP","PRT","ITA","GRC","IRL","EST","UKR","TUR"],
+      "explicit_or_recovered_primary": ["DNK","GRL","FRO","CAN","NOR","SWE","FIN","DEU","NLD","BEL","FRA","ESP","PRT","ITA","GRC","IRL","EST","UKR","TUR"],
       "variable_or_overlap": ["GBR","AUS"],
+      "partial_50_percent": ["ISL","GBR"],
       "future_or_reconnection": ["IRQ","SYR","RUS"],
       "provisional": ["MAR"],
       "symbolic_function": "ascent / order / development / memory / civilization / Father / Throne",
@@ -33,11 +34,11 @@
     },
     "west": {
       "status": "developed but broader and less institutionally bounded than North",
-      "explicit_or_recovered_primary": ["USA","ISR","ARG","CHL","COL","ECU","GUY","PRY","PER","SUR","URY","VEN"],
-      "strong_overlap": ["GBR","CAN","AUS","NZL","JPN","KOR","SAU"],
-      "hinge": ["BOL","BRA"],
+      "explicit_or_recovered_primary": ["USA","ISR","COL","ECU","GUY","PRY","PER","SUR","VEN"],
+      "strong_overlap": ["GBR","AUS","NZL","JPN","KOR","SAU"],
+      "hinge": ["BOL"],
       "symbolic_function": "American / Israeli institutional power, finance, military-technology, disruption and visible-system field",
-      "notes": "Recovered West is U.S.-centered and Atlantic/American. South America was described as West-primary unless specifically pulled toward East/North. MERCOSUR demonstrates that real integration can cross the project West/East hinge. APEC likewise shows West, East and South economies occupying one economic forum.",
+      "notes": "Recovered West is U.S.-centered and Atlantic/American. The earlier South America West-primary heuristic is superseded for Brazil, Chile, Uruguay and Argentina; Canada is also removed from project West. MERCOSUR demonstrates that real integration can cross the project West/East hinge. APEC likewise shows West, East and South economies occupying one economic forum.",
       "confidence": "high at USA/Israel; medium across wider Americas and Indo-Pacific overlaps"
     },
     "east": {
@@ -83,8 +84,8 @@
     "MERCOSUR": {"source":"https://www.mercosur.int/en/about-mercosur/countries","interpretive_use":"South American integration crossing the project West/East hinge."}
   },
   "bridge_zones": {
-    "north_west": ["CAN","GBR","AUS"],
-    "west_east": ["BRA","BOL","SAU"],
+    "north_west": ["GBR","AUS"],
+    "west_east": ["BOL","SAU"],
     "east_south": ["IDN","MYS","THA","ZAF","VNM"],
     "south_west": ["AUS","NZL"],
     "north_center": ["TUR","IRQ","SYR"],

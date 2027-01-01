@@ -114,6 +114,13 @@ function hexToRgb(hex) {
   return [(parsed >> 16) & 255, (parsed >> 8) & 255, parsed & 255];
 }
 
+function affiliationColor(color, strength) {
+  if (typeof strength !== 'number' || strength >= 1 || strength <= 0) return color;
+  return '#' + hexToRgb(color).map(channel =>
+    Math.round(channel * strength + 255 * (1 - strength)).toString(16).padStart(2, '0')
+  ).join('');
+}
+
 function setBaseFill(expression) {
   for (const layerId of ['countries-fill', 'countries-extrude']) {
     if (!map.getLayer(layerId)) continue;
@@ -340,14 +347,21 @@ async function applyPatterns(setEntries) {
     memberships.set(entry.id, members);
     for (const code of members) allCodes.add(code);
   }
+  const axisProfiles = (await runtimeReady)?.axis?.countries || {};
   const patternByCode = {};
   for (const code of allCodes) {
     const matches = setEntries.filter(entry => memberships.get(entry.id)?.has(code));
     if (!matches.length) continue;
     if (matches.length <= 3) {
-      const signature = matches.map(entry => entry.id).sort().join('|');
+      const colors = matches.map(entry => {
+        const strength = entry.runtime_axis
+          ? axisProfiles[code]?.orientations?.find(item => item.axis === entry.runtime_axis && typeof item.strength === 'number')?.strength
+          : undefined;
+        return affiliationColor(entry.color || '#d8d8d8', strength);
+      });
+      const signature = matches.map((entry, index) => `${entry.id}:${colors[index]}`).join('|');
       const name = `atlas-p-${hashString(signature)}`;
-      ensurePatternImage(name, matches.map(entry => entry.color || '#d8d8d8'));
+      ensurePatternImage(name, colors);
       patternByCode[code] = name;
     } else {
       const name = `atlas-overlap-${matches.length}`;

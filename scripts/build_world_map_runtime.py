@@ -137,7 +137,7 @@ def normalize_axis_profile(profile: dict, default_profile: dict) -> dict:
     orientations = []
     for item in source.get("orientations", []) if isinstance(source, dict) else []:
         if isinstance(item, dict):
-            orientations.append({key:item.get(key) for key in ("axis","role","basis","confidence","note","source_url") if item.get(key) is not None})
+            orientations.append({key:item.get(key) for key in ("axis","role","basis","confidence","note","source_url","strength") if item.get(key) is not None})
     return {"status":source.get("status") or ("classified" if orientations else "unresolved"),"orientations":orientations}
 
 
@@ -148,7 +148,7 @@ def merge_axis_profile(base: dict, overlays: list[dict]) -> dict:
     for item in overlays or []:
         if not isinstance(item, dict):
             continue
-        normalized = {key:item.get(key) for key in ("axis","role","basis","confidence","note","source_url") if item.get(key) is not None}
+        normalized = {key:item.get(key) for key in ("axis","role","basis","confidence","note","source_url","strength") if item.get(key) is not None}
         key = (normalized.get("axis"), normalized.get("role"), normalized.get("basis"))
         if key not in seen:
             orientations.append(normalized)

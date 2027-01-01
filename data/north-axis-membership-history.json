@@ -1,7 +1,7 @@
 {
   "id":"north-axis-membership-history",
   "title":"North Axis — Versioned Membership / Relationship History",
-  "updated":"2026-09-10",
+  "updated":"2027-01-01",
   "status":"mixed conversation-recovered project history; primary-source recovery pending for some states",
   "purpose":"Preserve how the user's North geography changed over time instead of flattening changing formulations into one timeless membership list.",
   "rule":"This is not a legal alliance membership registry. It records project formulations and relationship status. Real EU, NATO, EEA and treaty memberships must be sourced separately.",
@@ -56,14 +56,22 @@
       "shared_or_cross_axis":["Australia"],
       "reported_scale":"approximately 900 million in project language",
       "scale_note":"Population-scale headline requires a dated membership definition and recalculation before use as empirical demographic fact."
+    },
+    {
+      "period":"2027-01-01 map revision",
+      "provenance":"direct user instruction",
+      "partial_north_50_percent":["Iceland","United Kingdom"],
+      "removed_from_project_west":["Brazil","Chile","Uruguay","Argentina","Canada"],
+      "note":"Existing non-West orientations are preserved; Britain retains its existing West orientation. This is a project map update, not an assertion of formal alliances or political consent."
     }
   ],
   "canonical_current_model":{
     "anchor":["Denmark","Greenland","Faroe Islands"],
-    "core_northern_system":["Norway","Sweden","Finland","Iceland","Canada"],
+    "core_northern_system":["Norway","Sweden","Finland","Canada"],
+    "partial_north_50_percent":["Iceland","United Kingdom"],
     "european_field":"European states and institutions are represented by relationship strength and function rather than forced binary membership.",
     "strategic_extension":["Ukraine","Türkiye"],
-    "variable_nodes":["United Kingdom / England / Scotland status must remain versioned"],
+    "variable_nodes":["United Kingdom / England / Scotland status must remain versioned; current map uses 50% North for the United Kingdom"],
     "future_or_reconnection":["Russia","Mesopotamian links"],
     "external_relations":["United States","Israel","BRICS"],
     "shared_or_cross_axis":["Australia"]

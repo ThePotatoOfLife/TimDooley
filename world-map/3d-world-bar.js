@@ -268,6 +268,9 @@
       const labels = sets.slice(0,3).map(entry => entry.label).join(' · ');
       lines.push(`<div><span>Sets</span><b>${esc(labels)}${sets.length>3?` +${sets.length-3}`:''}</b></div>`);
       lines.push('<div><span>Encoding</span><b>Pattern + membership text</b></div>');
+      if (sets.some(entry => entry.id === 'axis.north')) {
+        lines.push('<div><span>North</span><b><i style="display:inline-block;width:10px;height:10px;background:#79D6FF;border-radius:2px"></i> Full · <i style="display:inline-block;width:10px;height:10px;background:#BCEBFF;border-radius:2px"></i> 50%</b></div>');
+      }
       const semantics = [...new Set(sets.map(layerMeta).filter(Boolean))].join(' · ');
       if (semantics) lines.push(`<div><span>Set types</span><b>${esc(semantics)}</b></div>`);
       const matchCount = Number(view?.matchCount);
